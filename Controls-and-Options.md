@@ -25,4 +25,4 @@ warp menu: Up/Down chooses, Enter warps, F8 closes it. Use warps while
 walking around in the field. "CHEATS" shows in the corner while any cheat is
 on.
 
-Source checked: 2026-09-30, [README snapshot](https://github.com/Blizz127/parasite-eve-decomp-port/blob/72c204266416e46c6e661ac3825d4cc4a528b9da/README.md).
+Source checked: 2026-10-08, [README snapshot](https://github.com/Blizz127/parasite-eve-decomp-port/blob/d996021ff50b9a06833eded23f7001fea5ef3d21/README.md).

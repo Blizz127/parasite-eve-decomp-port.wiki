@@ -25,4 +25,4 @@
 
 A black screen or executable permission error has no release-specific user fix documented here. Include the exact terminal output in a bug report. Some older developer notes describe bootstrap black-screen stages; those are not instructions for the shipped Day 1 r5.
 
-Source checked: 2026-09-30, [README snapshot](https://github.com/Blizz127/parasite-eve-decomp-port/blob/72c204266416e46c6e661ac3825d4cc4a528b9da/README.md).
+Source checked: 2026-10-08, [README snapshot](https://github.com/Blizz127/parasite-eve-decomp-port/blob/d996021ff50b9a06833eded23f7001fea5ef3d21/README.md).
