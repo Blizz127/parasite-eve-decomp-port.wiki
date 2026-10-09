@@ -13,13 +13,13 @@ Memory-card saves use the application’s per-user data directory and survive in
 
 ## Experimental native-only build (advanced users)
 
-As of 2026-10-07, an experimental native-only checkpoint release is available for testing: [`native-only-328511c8`](https://github.com/Blizz127/parasite-eve-decomp-port/releases/tag/native-only-328511c8). It runs only native C with no MIPS interpreter or CPU emulation. It plays Day 1 through to the opening of Day 2 on a real disc image but has not been tested on real hardware. Functions not yet ported cause the game to stop with a `CPU_BOUNDARY/REFUSED` message naming the missing function.
+As of 2026-10-08, an experimental native-only checkpoint release is available for testing: [`native-only-ab6de50b`](https://github.com/Blizz127/parasite-eve-decomp-port/releases/tag/native-only-ab6de50b), which supersedes `native-only-328511c8`. It runs only native C with no MIPS interpreter or CPU emulation. It plays Day 1 through to the opening of Day 2 on a real disc image, but it is untested by hand past Day 1 and has not been tested on real hardware. Functions and rooms not yet ported cause the game to stop with a `CPU_BOUNDARY/REFUSED` message.
 
 If you want to test this checkpoint:
-1. Download from the [releases page](https://github.com/Blizz127/parasite-eve-decomp-port/releases/tag/native-only-328511c8); look for `parasite-eve-native-only-328511c8-linux-x64.tar.gz`.
-2. Unpack and run it the same way as r5.
-3. Check [NATIVE_ONLY_STATUS.md](https://github.com/Blizz127/parasite-eve-decomp-port/blob/main/docs/port/NATIVE_ONLY_STATUS.md) for a detailed list of what works and what stops the game. Report any new `CPU_BOUNDARY` stops as bugs.
 
-**Build from source:** the public matching decompilation build is documented with Git, Docker and your own disc at [Build from source](https://github.com/Blizz127/parasite-eve-decomp-port#build-from-source). It sets up the toolchain, extracts, splits, builds and verifies the retail executable. The native `pc_port/` cannot yet be built from this public snapshot because replacement of the withheld SDK-derived port layer is incomplete; use the prebuilt release to play.
+1. Download `parasite-eve-native-only-ab6de50b-linux-x64.tar.gz` (and optionally `SHA256SUMS`) from the [releases page](https://github.com/Blizz127/parasite-eve-decomp-port/releases/tag/native-only-ab6de50b).
+2. Unpack it: `mkdir -p ~/Games && tar xzf parasite-eve-native-only-ab6de50b-linux-x64.tar.gz -C ~/Games`.
+3. Run `~/Games/parasite-eve-day1-preview/parasite-eve-preview "/path/to/Parasite Eve (USA) (Disc 1).bin"`. The argument can be the `.bin`, the `.cue` or their folder. Controls and options are in `README-PREVIEW.txt` inside the archive.
+4. Check [NATIVE_ONLY_STATUS.md](https://github.com/Blizz127/parasite-eve-decomp-port/blob/main/docs/port/NATIVE_ONLY_STATUS.md) for what works and what stops the game. Report any new `CPU_BOUNDARY` stops as bugs.
 
-Source checked: 2026-10-08, [README snapshot](https://github.com/Blizz127/parasite-eve-decomp-port/blob/d996021ff50b9a06833eded23f7001fea5ef3d21/README.md).
+Source checked: 2026-10-09, [README snapshot](https://github.com/Blizz127/parasite-eve-decomp-port/blob/66b94550b6d7e3ec914d819ca707119bf1052c9a/README.md).
