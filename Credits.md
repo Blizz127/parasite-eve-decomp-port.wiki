@@ -124,4 +124,4 @@ Third-party components keep their own licenses. See
 [CREDITS.md](https://github.com/Blizz127/parasite-eve-decomp-port/blob/main/CREDITS.md) and [pc_port/THIRD_PARTY.md](https://github.com/Blizz127/parasite-eve-decomp-port/blob/main/pc_port/THIRD_PARTY.md).
 
 
-Source checked: 2026-09-30, [README snapshot](https://github.com/Blizz127/parasite-eve-decomp-port/blob/72c204266416e46c6e661ac3825d4cc4a528b9da/README.md).
+Source checked: 2026-10-10, [README snapshot](https://github.com/Blizz127/parasite-eve-decomp-port/blob/66b94550b6d7e3ec914d819ca707119bf1052c9a/README.md).

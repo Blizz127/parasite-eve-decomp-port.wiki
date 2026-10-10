@@ -13,13 +13,15 @@ Memory-card saves use the application’s per-user data directory and survive in
 
 ## Experimental native-only build (advanced users)
 
-As of 2026-10-08, an experimental native-only checkpoint release is available for testing: [`native-only-ab6de50b`](https://github.com/Blizz127/parasite-eve-decomp-port/releases/tag/native-only-ab6de50b), which supersedes `native-only-328511c8`. It runs only native C with no MIPS interpreter or CPU emulation. It plays Day 1 through to the opening of Day 2 on a real disc image, but it is untested by hand past Day 1 and has not been tested on real hardware. Functions and rooms not yet ported cause the game to stop with a `CPU_BOUNDARY/REFUSED` message.
+As of 2026-10-10, an experimental native-only checkpoint release is available for testing: [`native-only-e26d98fd`](https://github.com/Blizz127/parasite-eve-decomp-port/releases/tag/native-only-e26d98fd), which supersedes `native-only-72b2325d`, `native-only-ab6de50b` and earlier checkpoint builds. It runs only native C with no MIPS interpreter or CPU emulation. In automated regressions it plays Day 4 through in one continuous run, but handheld and hardware-specific features (Steam Game Mode controls, borderless black borders and on-screen keyboard on Alienware) remain pending check on hardware. Functions and rooms not yet ported cause the game to stop with a `CPU_BOUNDARY/REFUSED` message.
 
 If you want to test this checkpoint:
 
-1. Download `parasite-eve-native-only-ab6de50b-linux-x64.tar.gz` (and optionally `SHA256SUMS`) from the [releases page](https://github.com/Blizz127/parasite-eve-decomp-port/releases/tag/native-only-ab6de50b).
-2. Unpack it: `mkdir -p ~/Games && tar xzf parasite-eve-native-only-ab6de50b-linux-x64.tar.gz -C ~/Games`.
-3. Run `~/Games/parasite-eve-day1-preview/parasite-eve-preview "/path/to/Parasite Eve (USA) (Disc 1).bin"`. The argument can be the `.bin`, the `.cue` or their folder. Controls and options are in `README-PREVIEW.txt` inside the archive.
+1. Download `parasite-eve-native-only-e26d98fd-linux-x64.tar.gz` (and optionally `SHA256SUMS`) from the [releases page](https://github.com/Blizz127/parasite-eve-decomp-port/releases/tag/native-only-e26d98fd).
+2. Unpack it: `mkdir -p ~/Games && tar xzf parasite-eve-native-only-e26d98fd-linux-x64.tar.gz -C ~/Games`.
+3. Run `~/Games/parasite-eve-day1-preview/parasite-eve-preview "/path/to/Parasite Eve (USA) (Disc 1).bin"`. The argument can be the `.bin`, the `.cue` or their folder.
+   - For Disc 2 (disc swap screen later in the game), add `--disc2-image "/path/to/Parasite Eve (USA) (Disc 2).bin"` using your raw Disc 2 BIN file (Redump; not `.cue`).
+   - Controls and options are in `README-PREVIEW.txt` inside the archive.
 4. Check [NATIVE_ONLY_STATUS.md](https://github.com/Blizz127/parasite-eve-decomp-port/blob/main/docs/port/NATIVE_ONLY_STATUS.md) for what works and what stops the game. Report any new `CPU_BOUNDARY` stops as bugs.
 
-Source checked: 2026-10-09, [README snapshot](https://github.com/Blizz127/parasite-eve-decomp-port/blob/66b94550b6d7e3ec914d819ca707119bf1052c9a/README.md).
+Source checked: 2026-10-10, [README snapshot](https://github.com/Blizz127/parasite-eve-decomp-port/blob/66b94550b6d7e3ec914d819ca707119bf1052c9a/README.md).
